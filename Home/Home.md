@@ -1,4 +1,4 @@
-# This Documentation is the old documentation for Chorus major version 1.x #
+## This Documentation is the old documentation for Chorus major version 1.x ##
 
 For Chorus 2.x documentation see http://www.chorus-bdd.org
 
