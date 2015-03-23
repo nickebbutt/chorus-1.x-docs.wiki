@@ -1,6 +1,6 @@
 ## This Documentation is the old documentation for Chorus major version 1.x ##
 
-For Chorus 2.x documentation see http://www.chorus-bdd.org
+**For Chorus 2.x documentation see http://www.chorus-bdd.org**
 
 **What is Chorus?**
 
